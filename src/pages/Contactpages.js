@@ -1,5 +1,5 @@
 import React from 'react';
-import ContactHeader from '../components/ContactHeader';
+import ContactHeader from '../components/headers/ContactHeader';
 import ContactSection from '../components/ContactSection';
 
 const Contact = () => {

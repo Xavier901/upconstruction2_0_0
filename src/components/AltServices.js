@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-
+import altservices from '../assets/img/alt-services.jpg'
 
 const AltServices = () => {
   const features = [
@@ -31,7 +31,7 @@ const AltServices = () => {
       <div className="container">
         <div className="row justify-content-around gy-4">
           <div className="features-image col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <img src="assets/img/alt-services.jpg" alt="Construction team meeting" />
+            <img src={altservices} alt="Construction team meeting" />
           </div>
 
           <div className="col-lg-5 d-flex flex-column justify-content-center" data-aos="fade-up" data-aos-delay="200">

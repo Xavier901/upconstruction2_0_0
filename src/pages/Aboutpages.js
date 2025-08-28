@@ -1,5 +1,5 @@
 import React from 'react';
-import AboutHeader from '../components/AboutHeader';
+import AboutHeader from '../components/headers/AboutHeader';
 import AboutSection from '../components/AboutSection';
 import StatsCounter from '../components/StatsCounter';
 import AltServices from '../components/AltServices';

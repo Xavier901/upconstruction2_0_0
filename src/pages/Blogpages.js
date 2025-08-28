@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import BlogHeader from '../components/BlogHeader';
+import BlogHeader from '../components/headers/BlogHeader';
 import BlogPosts from '../components/BlogPosts';
 import BlogPagination from '../components/BlogPagination';
 

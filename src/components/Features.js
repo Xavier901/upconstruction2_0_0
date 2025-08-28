@@ -1,4 +1,9 @@
 import React, { useState } from 'react';
+import features_1 from '../assets/img/features-1.jpg'
+import features_2 from '../assets/img/features-2.jpg'
+import features_3 from '../assets/img/features-3.jpg'
+import features_4 from '../assets/img/features-4.jpg'
+
 
 const Features = () => {
   const [activeTab, setActiveTab] = useState('features-tab-1');
@@ -16,7 +21,7 @@ const Features = () => {
           'Comprehensive budget development and cost control',
           'Risk assessment and mitigation strategies'
         ],
-        image: 'assets/img/features-1.jpg'
+        image: features_1
       }
     },
     {
@@ -31,7 +36,7 @@ const Features = () => {
           'Sustainable design principles and green building techniques',
           'Value engineering to optimize project budget'
         ],
-        image: 'assets/img/features-2.jpg'
+        image: features_2
       }
     },
     {
@@ -46,7 +51,7 @@ const Features = () => {
           'Regular progress reporting and communication',
           'Adaptive problem-solving for unexpected challenges'
         ],
-        image: 'assets/img/features-3.jpg'
+        image:features_3
       }
     },
     {
@@ -61,7 +66,7 @@ const Features = () => {
           'Client training on systems and maintenance',
           'Post-construction support and warranty services'
         ],
-        image: 'assets/img/features-4.jpg'
+        image: features_4
       }
     }
   ];

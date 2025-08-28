@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-
+import
 const AboutHeader = () => {
   return (
     <div className="page-title dark-background" style={{backgroundImage: "url(assets/img/page-title-bg.jpg)"}}>

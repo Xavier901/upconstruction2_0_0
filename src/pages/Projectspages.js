@@ -1,5 +1,5 @@
 import React from 'react';
-import ProjectsHeader from '../components/ProjectsHeader';
+import ProjectsHeader from '../components/headers/ProjectsHeader';
 import ProjectsSection from '../components/ProjectsSection';
 
 const Projects = () => {
