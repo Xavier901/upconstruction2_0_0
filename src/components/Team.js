@@ -1,11 +1,18 @@
 import React from 'react';
+import team_1 from '../assets/img/team/team-1.jpg'
+import team_2 from '../assets/img/team/team-2.jpg'
+import team_3 from '../assets/img/team/team-3.jpg'
+import team_4 from '../assets/img/team/team-4.jpg'
+import team_5 from '../assets/img/team/team-5.jpg'
+import team_6 from '../assets/img/team/team-6.jpg'
+
 
 const Team = () => {
   const teamMembers = [
     {
       name: "Robert Johnson",
       position: "Chief Executive Officer",
-      image: "assets/img/team/team-1.jpg",
+      image: team_1 ,
       bio: "With over 30 years in the construction industry, Robert leads our company with vision and expertise in large-scale project management.",
       social: {
         twitter: "#",
@@ -17,7 +24,7 @@ const Team = () => {
     {
       name: "Sarah Williams",
       position: "Project Director",
-      image: "assets/img/team/team-2.jpg",
+      image: team_2,
       bio: "Sarah specializes in commercial construction projects and ensures every detail meets our exacting quality standards.",
       social: {
         twitter: "#",
@@ -29,7 +36,7 @@ const Team = () => {
     {
       name: "Michael Chen",
       position: "Chief Operations Officer",
-      image: "assets/img/team/team-3.jpg",
+      image: team_3,
       bio: "Michael oversees our daily operations, ensuring efficiency and excellence across all construction sites and departments.",
       social: {
         twitter: "#",
@@ -41,7 +48,7 @@ const Team = () => {
     {
       name: "Amanda Rodriguez",
       position: "Senior Architect",
-      image: "assets/img/team/team-4.jpg",
+      image: team_4,
       bio: "Amanda brings innovative design solutions that balance aesthetics, functionality, and sustainability in all our projects.",
       social: {
         twitter: "#",
@@ -53,7 +60,7 @@ const Team = () => {
     {
       name: "David Wilson",
       position: "Construction Manager",
-      image: "assets/img/team/team-5.jpg",
+      image: team_5,
       bio: "David ensures that every construction project is completed on schedule while maintaining the highest safety standards.",
       social: {
         twitter: "#",
@@ -65,7 +72,7 @@ const Team = () => {
     {
       name: "Jennifer Martinez",
       position: "Sustainability Specialist",
-      image: "assets/img/team/team-6.jpg",
+      image: team_6,
       bio: "Jennifer leads our green building initiatives, implementing sustainable practices across all our construction projects.",
       social: {
         twitter: "#",

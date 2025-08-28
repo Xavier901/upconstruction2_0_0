@@ -8,6 +8,429 @@
 
 
 
+
+
+
+
+
+/* Project Details Page Styles */
+.project-details-page .page-title {
+  padding: 80px 0;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Project Details Slider */
+.portfolio-details-slider {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+}
+
+.portfolio-details-slider img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  color: white;
+  background: rgba(13, 66, 255, 0.8);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.swiper-button-prev:after,
+.swiper-button-next:after {
+  font-size: 1.5rem;
+}
+
+.swiper-pagination-bullet {
+  background: white;
+  opacity: 0.5;
+}
+
+.swiper-pagination-bullet-active {
+  background: #0d42ff;
+  opacity: 1;
+}
+
+/* Project Information */
+.portfolio-info {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+}
+
+.portfolio-info h3 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+}
+
+.portfolio-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.portfolio-info ul li {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.portfolio-info ul li:last-child {
+  border-bottom: none;
+  justify-content: center;
+}
+
+.portfolio-info strong {
+  color: #333;
+  margin-right: 10px;
+}
+
+.btn-visit {
+  background: #0d42ff;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.btn-visit:hover {
+  background: #0039e6;
+}
+
+/* Portfolio Description */
+.portfolio-description h2 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.portfolio-description h4 {
+  color: #0d42ff;
+  margin: 30px 0 15px 0;
+}
+
+.portfolio-description ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.portfolio-description ul li {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.portfolio-description ul li i {
+  color: #0d42ff;
+  margin-right: 10px;
+  font-size: 1.2rem;
+}
+
+/* Testimonial */
+.testimonial-item {
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 8px;
+  margin: 30px 0;
+  border-left: 4px solid #0d42ff;
+}
+
+.testimonial-item p {
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.testimonial-item div {
+  display: flex;
+  align-items: center;
+}
+
+.testimonial-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 15px;
+}
+
+.testimonial-item h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.testimonial-item h4 {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* Portfolio CTA */
+.portfolio-cta {
+  background: #0d42ff;
+  color: white;
+  padding: 25px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.portfolio-cta h4 {
+  color: white;
+  margin-bottom: 15px;
+}
+
+.portfolio-cta p {
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+.portfolio-cta .btn {
+  background: white;
+  color: #0d42ff;
+  border: none;
+}
+
+.portfolio-cta .btn:hover {
+  background: #f8f9fa;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .project-details-page .page-title {
+    padding: 60px 0;
+  }
+  
+  .portfolio-details-slider img {
+    height: 300px;
+  }
+  
+  .swiper-button-prev,
+  .swiper-button-next {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .portfolio-info {
+    margin-top: 30px;
+  }
+  
+  .portfolio-info ul li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .portfolio-info strong {
+    margin-bottom: 5px;
+  }
+  
+  .testimonial-item div {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .testimonial-img {
+    margin-right: 0;
+    margin-bottom: 15px;
+  }
+}
+
+
+
+
+
+
+
+/* Service Icons Styling */
+.service-item .icon {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.service-item .icon i {
+  font-size: 3rem;
+  color: #0d42ff;
+  transition: all 0.3s ease;
+}
+
+.service-item:hover .icon i {
+  transform: scale(1.1);
+  color: #0039e6;
+}
+
+/* For React Icons */
+.service-item .icon-wrapper {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.service-item .icon-wrapper svg {
+  font-size: 3rem;
+  color: #0d42ff;
+  transition: all 0.3s ease;
+}
+
+.service-item:hover .icon-wrapper svg {
+  transform: scale(1.1);
+  color: #0039e6;
+}
+
+/* Bootstrap Icons specific */
+.bi-building, 
+.bi-lightning, 
+.bi-pencil, 
+.bi-clipboard-check, 
+.bi-geo-alt, 
+.bi-tools {
+  font-size: 3rem;
+  color: #0d42ff;
+}
+
+
+
+
+
+
+/* Service Details Page Styles */
+.service-details-page .page-title {
+  padding: 80px 0;
+  background-size: cover;
+  background-position: center;
+}
+
+.services-list {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.services-list a {
+  display: block;
+  padding: 12px 15px;
+  margin: 5px 0;
+  color: #333;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.services-list a:hover,
+.services-list a.active {
+  background: #0d42ff;
+  color: white;
+}
+
+.services-img {
+  border-radius: 8px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+}
+
+.service-details h3 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+.service-details h4 {
+  color: #0d42ff;
+  margin: 25px 0 15px 0;
+}
+
+.service-details ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.service-details ul li {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.service-details ul li i {
+  color: #0d42ff;
+  margin-right: 10px;
+  font-size: 1.2rem;
+}
+
+.service-cta {
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 8px;
+  border-left: 4px solid #0d42ff;
+}
+
+.service-cta h4 {
+  margin-top: 0;
+}
+
+/* Breadcrumbs styling */
+.breadcrumbs ol {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0 0;
+  flex-wrap: wrap;
+}
+
+.breadcrumbs ol li {
+  margin-right: 10px;
+}
+
+.breadcrumbs ol li:not(:last-child)::after {
+  content: '/';
+  margin-left: 10px;
+  color: #ccc;
+}
+
+.breadcrumbs ol li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.breadcrumbs ol li.current {
+  color: #0d42ff;
+  font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .service-details-page .page-title {
+    padding: 60px 0;
+  }
+  
+  .services-list {
+    margin-bottom: 20px;
+  }
+  
+  .services-img {
+    margin-bottom: 20px;
+  }
+}
+
+
+
 /* Filter buttons container */
 .portfolio-filters {
   display: flex;

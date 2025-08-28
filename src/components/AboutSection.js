@@ -1,4 +1,6 @@
 import React from 'react';
+import about from '../assets/img/about.jpg'
+
 
 const AboutSection = () => {
   return (
@@ -6,7 +8,7 @@ const AboutSection = () => {
       <div className="container">
         <div className="row position-relative">
           <div className="col-lg-7 about-img" data-aos="zoom-out" data-aos-delay="200">
-            <img src="assets/img/about.jpg" alt="BuildMaster Construction Team" />
+            <img src={about} alt="BuildMaster Construction Team" />
           </div>
 
           <div className="col-lg-7" data-aos="fade-up" data-aos-delay="100">

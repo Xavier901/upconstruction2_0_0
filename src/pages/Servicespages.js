@@ -1,16 +1,16 @@
 import React from 'react';
 import ServicesHeader from '../components/headers/ServicesHeader';
-import ServicesSection from '../components/ServicesSection';
+import Services from '../components/Services';
 import FeaturesCards from '../components/FeaturesCards';
 import AltServices2 from '../components/AltServices2';
 import Testimonials from '../components/Testimonials';
 
-const Services = () => {
+const ServicesPage = () => {
   return (
     <div className="services-page">
       <ServicesHeader />
       <main className="main">
-        <ServicesSection />
+        <Services/>
         <FeaturesCards />
         <AltServices2 />
         <Testimonials />
@@ -19,4 +19,4 @@ const Services = () => {
   );
 };
 
-export default Services;
+export default ServicesPage;

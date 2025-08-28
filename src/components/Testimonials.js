@@ -1,4 +1,9 @@
 import React, { useEffect } from 'react';
+import testimonials_1 from '../assets/img/testimonials/testimonials-1.jpg'
+import testimonials_2 from '../assets/img/testimonials/testimonials-2.jpg'
+import testimonials_3 from '../assets/img/testimonials/testimonials-3.jpg'
+import testimonials_4 from '../assets/img/testimonials/testimonials-4.jpg'
+import testimonials_5 from '../assets/img/testimonials/testimonials-5.jpg'
 
 const Testimonials = () => {
   useEffect(() => {
@@ -38,31 +43,31 @@ const Testimonials = () => {
     {
       name: "Robert Johnson",
       position: "Property Developer",
-      image: "assets/img/testimonials/testimonials-1.jpg",
+      image: testimonials_1,
       content: "BuildMaster Construction delivered exceptional quality on our commercial complex. Their attention to detail and project management skills ensured we stayed on schedule and within budget. I would highly recommend them for any construction project."
     },
     {
       name: "Sarah Williams",
       position: "Homeowner",
-      image: "assets/img/testimonials/testimonials-2.jpg",
+      image: testimonials_2,
       content: "We hired BuildMaster for a complete home renovation, and we couldn't be happier with the results. The team was professional, communicative, and the craftsmanship exceeded our expectations. They transformed our outdated house into our dream home."
     },
     {
       name: "Michael Chen",
       position: "Business Owner",
-      image: "assets/img/testimonials/testimonials-3.jpg",
+      image: testimonials_3,
       content: "As a restaurant owner, I needed a contractor who understood the unique requirements of commercial food service spaces. BuildMaster delivered a beautiful, functional space that has received countless compliments from our customers."
     },
     {
       name: "Jennifer Martinez",
       position: "Facility Manager",
-      image: "assets/img/testimonials/testimonials-4.jpg",
+      image: testimonials_4,
       content: "The BuildMaster team handled our office expansion with professionalism and expertise. They minimized disruption to our daily operations and delivered a beautiful space that has improved our workplace environment significantly."
     },
     {
       name: "David Wilson",
       position: "Real Estate Investor",
-      image: "assets/img/testimonials/testimonials-5.jpg",
+      image: testimonials_5,
       content: "I've worked with many construction firms over the years, and BuildMaster stands out for their integrity, quality work, and commitment to deadlines. They've become my go-to contractor for all my investment properties."
     }
   ];

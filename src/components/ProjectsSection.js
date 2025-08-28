@@ -248,7 +248,7 @@ const ProjectsSection = () => {
                           <i className="bi bi-zoom-in"></i>
                         </a>
                         <Link to={`/project-details/${project.id}`} title="More Details" className="details-link">
-                          <i className="bi bi-link-45deg"></i>
+                        <i className="bi bi-link-45deg"></i>
                         </Link>
                       </div>
                     </div>

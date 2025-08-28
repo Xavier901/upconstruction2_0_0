@@ -1,4 +1,6 @@
 import React from 'react';
+import features_3_2 from '../assets/img/features-3-2.jpg'
+
 
 const AltServices2 = () => {
   return (
@@ -45,7 +47,7 @@ const AltServices2 = () => {
           </div>
 
           <div className="features-image col-lg-5 order-1 order-lg-2" data-aos="fade-up" data-aos-delay="200">
-            <img src="assets/img/features-3-2.jpg" alt="Construction Innovation" />
+            <img src={features_3_2} alt="Construction Innovation" />
           </div>
         </div>
       </div>

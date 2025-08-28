@@ -6,7 +6,7 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 
-import Header from './components/Header';
+import Header from './components/headers/Header';
 import Footer from './components/Footer';
 import ScrollTop from './components/ScrollTop';
 import Homepages from './pages/Homepages.js';
@@ -15,6 +15,12 @@ import Projects from './pages/Projectspages.js';
 import About from './pages/Aboutpages.js';
 import Blog from './pages/Blogpages.js';
 import Contact from './pages/Contactpages.js';
+import ServiceDetails from './pages/CreateServiceDetails.js';
+
+import ProjectDetails from './pages/ProjectDetails.js';
+import BlogDetails from './pages/BlogDetailspage.js';
+
+
 
 function App() {
   useEffect(() => {
@@ -38,6 +44,11 @@ function App() {
           <Route path="/about" element={<About />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/contact" element={<Contact />} />
+
+          <Route path="/services/:id" element={<ServiceDetails />} />
+          <Route path="/project-details/:id" element={<ProjectDetails />} />
+          <Route path="/blog-details/:id" element={<BlogDetails />} />
+
         </Routes>
         <Footer />
         <ScrollTop />
