@@ -39,10 +39,10 @@ const Footer = () => {
             <h4>Our Services</h4>
             <ul>
               <li><Link to="/services">General Contracting</Link></li>
-              <li><Link to="/services">Design-Build</Link></li>
-              <li><Link to="/services">Construction Management</Link></li>
-              <li><Link to="/services">Renovation</Link></li>
-              <li><Link to="/services">Facility Maintenance</Link></li>
+              <li><Link to="/services/:2">Design-Build</Link></li>
+              <li><Link to="/services/:3">Construction Management</Link></li>
+              <li><Link to="/services/:4">Renovation</Link></li>
+              <li><Link to="/services/:5">Facility Maintenance</Link></li>
             </ul>
           </div>
 

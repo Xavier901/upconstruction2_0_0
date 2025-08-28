@@ -13,6 +13,7 @@ import hero_carousel_5 from '../assets/img/hero-carousel/hero-carousel-5.jpg'
 import hero_carousel_1 from '../assets/img/hero-carousel/hero-carousel-1.jpg'
 
 
+
 const Hero = () => {
   return (
     <section id="hero" className="hero section dark-background">
